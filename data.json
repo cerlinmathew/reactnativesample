@@ -1,0 +1,17 @@
+[
+    {"id": "1", "type": "Grass", "name": "Bulbasaur"},
+    {"id": "2", "type": "Fire", "name": "Charmander"},
+    {"id": "3", "type": "Water", "name": "Squirtle"},
+    {"id": "4", "type": "Electric", "name": "Pikachu"},
+    {"id": "5", "type": "Psychic", "name": "Mewtwo"},
+    {"id": "6", "type": "Ice", "name": "Articuno"},
+    {"id": "7", "type": "Dragon", "name": "Dragonite"},
+    {"id": "8", "type": "Dark", "name": "Umbreon"},
+    {"id": "9", "type": "Fairy", "name": "Sylveon"},
+    {"id": "10", "type": "Normal", "name": "Eevee"},
+    {"id": "11", "type": "Fighting", "name": "Machamp"},
+    {"id": "12", "type": "Flying", "name": "Pidgeot"},
+    {"id": "13", "type": "Poison", "name": "Gengar"},
+    {"id": "14", "type": "Ground", "name": "Groudon"},
+    {"id": "15", "type": "Rock", "name": "Onix"}
+]
